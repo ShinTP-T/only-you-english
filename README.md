@@ -406,7 +406,8 @@ JWS led the project, made the translation decisions and play-tested the game. Th
 were carried out with an AI assistant (Anthropic's Claude, in Claude Code), under the direction and review of JWS. The movie
 converter is based on FFmpeg's Indeo 3 decoder (LGPL-2.1-or-later). Full credits are in [CREDITS.md](CREDITS.md).
 
-English editions of three related games are also available:
+English editions of four related games are also available:
+[*The Bistro: Masters of Food & Wine*](https://github.com/ShinTP-T/the-bistro-ps1-english) (PlayStation),
 [*The Bistro*](https://github.com/ShinTP-T/the-bistro-english),
 [*The Bistro: Challenge Taiwan*](https://github.com/ShinTP-T/challenge-taiwan-english) and
 [*The Bistro 2*](https://github.com/ShinTP-T/the-bistro-2-english).
