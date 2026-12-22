@@ -1,0 +1,2 @@
+# Keep every file byte for byte (LF), so a clone or archive rebuilds the same release on any PC.
+* -text

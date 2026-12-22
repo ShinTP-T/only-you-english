@@ -1,0 +1,61 @@
+name: Bug report
+description: An error, untranslated text or a malfunction in the English edition.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports help to improve the English edition. If the club does not open or no guests arrive, the section
+        **Problems** in the player's manual should be consulted first. Game files and disc images must not be attached.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of problem
+      options:
+        - Untranslated, wrong or awkward text
+        - Text cut off or overlapping
+        - Picture or display problem
+        - Setup or uninstall problem
+        - The game crashes or freezes
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Description
+      description: The place in the game (menu, dialog or event), the steps that lead to the problem and what was shown, with a screenshot where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and display scaling
+      placeholder: e.g. Windows 11, 125%
+  - type: dropdown
+    id: copy
+    attributes:
+      label: Copy of the game used for installation
+      options:
+        - Disc or disc image
+        - Installed copy
+        - Other
+  - type: input
+    id: version
+    attributes:
+      label: English edition version
+      placeholder: e.g. 1.0.0 (Windows Settings > Apps, or the Setup file name)
+  - type: input
+    id: club
+    attributes:
+      label: District and club
+      placeholder: e.g. Osaka, new club; or the Osaka sample
+  - type: textarea
+    id: save
+    attributes:
+      label: Saved game
+      description: Where possible, the .onl saved game in a .zip file.

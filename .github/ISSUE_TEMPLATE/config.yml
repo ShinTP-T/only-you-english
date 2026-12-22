@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Player's manual
+    url: https://github.com/ShinTP-T/only-you-english/blob/main/manual/oy_manual.md
+    about: Quick start, a description of each screen, and troubleshooting.
